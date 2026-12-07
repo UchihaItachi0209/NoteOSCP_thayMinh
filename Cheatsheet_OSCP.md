@@ -1,5 +1,5 @@
-# 🔥 OSCP PEN-200 CHEAT SHEET — KHÔNG DÙNG AI KHI THI
-> Tổng hợp mindset + lệnh cụ thể + nguồn tool. Học thuộc, copy-paste khi thi.
+# 🔥 OSCP PEN-200 CHEAT SHEET
+> Tổng hợp mindset + lệnh cụ thể + nguồn tool. 
 
 ---
 
